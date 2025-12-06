@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>demo</title>
+<meta charset="utf-8">
+<metaname="viewport"content="width=device-width,initial-scale=1.0">
+</head>
+<body>
+<h4><font face="verdana"color="red">Computer Fundamentals</font></h4>
+<p><font face="impact" size="6" color="#232de6"> Computer is an electronic device which is used to do both arithematical and logical operations.The  word computer is dervied
+from thr Greek word compute which means to calculte </font></p> 
+</body>
+</html>

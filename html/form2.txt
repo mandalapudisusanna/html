@@ -1,0 +1,34 @@
+<!demotype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+</head>
+<body bgcolor="#DAF7A6">
+<form name="fm1">
+<div style="margin-left:500px;margin-top:200px;">
+<filedset style="width:290px;">
+<legend>LOGIN FORM</legend>
+<table>
+
+<tr>
+<td><label for="un">User Name:</label></td>
+<td><input type="text" name="uname" id="un" required placeholder="user name" autofocus></td>
+</tr>
+<tr>
+<td><label for="ps">Password:</label></td>
+<td><input type="password" name="pwd" id="pws" required placeholder="password" autofocus></td>
+</tr>
+
+<tr>
+<td></td>
+<td><input type="submit" value="submit"><input type="reset" value="reset">
+</td>
+</tr>
+</table>
+</legend>
+</fieldset>
+</div>
+</form>
+</body>
+</html>

@@ -1,0 +1,99 @@
+🔹 Beginner Level
+
+1.Create a basic HTML page with:
+
+A heading (h1)
+
+A paragraph (p)
+
+A link to Google (<a>)
+
+2.Write code to display:
+
+An unordered list of 5 fruits
+
+An ordered list of your daily routine
+
+3.Make a table showing:
+
+Student Name, Roll No, Marks
+
+Add at least 3 students
+
+4.Create a form with:
+
+Name, Email, Password fields
+
+A Submit button
+
+Add an image to your page with <img> and set width = 300px.
+
+🔹 Intermediate Level
+
+1.Create a table for a school timetable (5 days × 6 periods).
+
+2.Make a form for Job Application with:
+
+Text fields: Name, Qualification
+
+Radio buttons: Gender
+
+Checkbox: Skills (HTML, CSS, JS)
+
+File upload for resume
+
+Use rowspan & colspan to make a marksheet table:
+
+One column for Name
+
+Two columns for marks (Math, Science)
+
+3.Create a page with:
+
+A heading
+
+A paragraph describing yourself
+
+An image of your favorite place
+
+A link to your favorite website
+
+4.Create a login form with:
+
+Username & password fields
+
+A checkbox for "Remember Me"
+
+A Login button
+
+🔹 Challenging Level
+
+1.Design a Student Registration Form (like the one we worked on) with proper inputs.
+
+Create a profile card using a table:
+
+Row 1: Profile picture
+
+Row 2: Name
+
+Row 3: Bio
+
+2.Build a nested list for:
+
+Courses → Subjects under each course
+
+3.Make a table showing:
+
+Countries and their capitals
+
+Use rowspan for grouping continents
+
+4.Design a simple web page with:
+
+A header (site title)
+
+A navigation bar (Home, About, Contact)
+
+A content section
+
+A footer

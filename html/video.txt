@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>demo</title>
+<meta charset="utf-8">
+<metaname="viewport" content=width=device-width,inital-scale=1.0">
+</head>
+<body>
+<h6>Video Example</h6>
+<videocontrols width="300" height="300">
+<source src="file://d:/video/video.mp4" type="video/mp4">
+</video>
+</body>
+</html>
+
+
+
